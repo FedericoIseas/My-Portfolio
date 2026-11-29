@@ -144,7 +144,9 @@ const planEstudios = [
       {
         nameES: "Lenguajes Formales y Computabilidad",
         nameEN: "Formal Languages and Computability",
-        status: "in_progress"
+        status: "in_progress",
+        summaryES: "Lenguajes formales, alfabetos y palabras, expresiones regulares, gramáticas formales, autómatas finitos (AFD y AFND), minimización, máquinas secuenciales, autómatas a pila, lenguajes independientes del contexto, máquinas de Turing, problemas indecidibles y el problema de la parada.",
+        summaryEN: "Formal languages, alphabets and words, regular expressions, formal grammars, finite automata (DFA and NFA), minimization, sequential machines, pushdown automata, context-free languages, Turing machines, undecidable problems, and the halting problem."
       },
       {
         nameES: "Taller de Algoritmos y Estructura de Datos I",
