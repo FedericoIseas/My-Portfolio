@@ -218,7 +218,11 @@ const planEstudios = [
       {
         nameES: "Principios de Economía",
         nameEN: "Principles of Economics",
-        status: "in_progress"
+        status: "approved",
+        grade: 8,
+        type: "promotion",
+        summaryES: "Principios fundamentales de la economía, teoría y política económica, microeconomía, oferta y demanda, elasticidad, costos de producción, mercados competitivos y monopolio, mercado de trabajo, macroeconomía, PBI real y nominal, oferta y demanda agregadas, políticas fiscal y monetaria, dinero, inflación, crecimiento económico y productividad.",
+        summaryEN: "Fundamental principles of economics, economic theory and policy, microeconomics, supply and demand, elasticity, production costs, competitive markets and monopoly, labor market, macroeconomics, real and nominal GDP, aggregate supply and demand, fiscal and monetary policies, money, inflation, economic growth, and productivity."
       },
       {
         nameES: "Pruebas de Sistemas",
